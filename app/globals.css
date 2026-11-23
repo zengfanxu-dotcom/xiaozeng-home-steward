@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-sans-family);
+  --font-serif: var(--font-serif-family);
+  --radius-sm: calc(var(--radius) * 0.65);
+  --radius-md: calc(var(--radius) * 0.82);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.35);
+  --radius-2xl: calc(var(--radius) * 1.7);
+}
+
+:root {
+  --background: #f5f3ec;
+  --foreground: #1d2922;
+  --card: #fffefa;
+  --card-foreground: #1d2922;
+  --popover: #fffefa;
+  --popover-foreground: #1d2922;
+  --primary: #275e46;
+  --primary-foreground: #fff;
+  --secondary: #dde9e0;
+  --secondary-foreground: #275e46;
+  --muted: #ebeae4;
+  --muted-foreground: #727a74;
+  --accent: #e4ede6;
+  --accent-foreground: #214f3c;
+  --destructive: #ae4d43;
+  --border: #dfded7;
+  --input: #d8d9d3;
+  --ring: #5b8b70;
+  --hairline: rgba(37, 57, 45, 0.11);
+  --sidebar: #f9f8f3;
+  --radius: 0.75rem;
+  --font-sans-family:
+    'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-serif-family: 'Iowan Old Style', 'Songti SC', 'STSong', serif;
+}
+
+.dark {
+  --background: #18211c;
+  --foreground: #eef2ee;
+  --card: #202b24;
+  --card-foreground: #eef2ee;
+  --popover: #202b24;
+  --popover-foreground: #eef2ee;
+  --primary: #91bea2;
+  --primary-foreground: #132019;
+  --secondary: #2c3c32;
+  --secondary-foreground: #dce9df;
+  --muted: #29342d;
+  --muted-foreground: #aab4ad;
+  --accent: #304138;
+  --accent-foreground: #eef2ee;
+  --destructive: #df8177;
+  --border: #344139;
+  --input: #3b4940;
+  --ring: #91bea2;
+  --hairline: rgba(232, 241, 234, 0.11);
+  --sidebar: #1b251f;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .nav-item {
+    @apply flex h-10 w-full items-center gap-3 rounded-xl px-3 text-left text-[13px] font-medium transition-colors;
+  }
+  .nav-item-active {
+    @apply bg-primary text-primary-foreground shadow-[0_6px_18px_rgba(39,94,70,.14)];
+  }
+  .status-chip {
+    @apply rounded-full px-2 py-0.5 text-[10px] font-semibold;
+  }
+  .status-warning {
+    background: #f2e2ce;
+    color: #965722;
+  }
+  .status-expiry {
+    background: #f2dcd8;
+    color: #a05549;
+  }
+}
+
+::selection {
+  background: rgba(39, 94, 70, 0.18);
+}

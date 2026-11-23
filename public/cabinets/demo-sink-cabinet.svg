@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">水槽下柜演示示意图</title>
+  <desc id="desc">用于公开仓库的虚构收纳分区示意，不含真实室内照片。</desc>
+  <rect width="1200" height="720" fill="#e9e5db"/>
+  <rect x="106" y="120" width="988" height="500" rx="26" fill="#f7f4eb" stroke="#c9c1b2" stroke-width="14"/>
+  <path d="M180 190h840" stroke="#b9b09f" stroke-width="20" stroke-linecap="round"/>
+  <path d="M600 190v360M315 190v360M885 190v360" stroke="#d8d0c1" stroke-width="10"/>
+  <rect x="185" y="258" width="225" height="224" rx="18" fill="#dce8ed"/>
+  <rect x="465" y="258" width="225" height="224" rx="18" fill="#f1e6d4"/>
+  <rect x="745" y="258" width="225" height="224" rx="18" fill="#dfe8d9"/>
+  <path d="M250 365h96M530 365h96M810 365h96" stroke="#78919c" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="298" cy="400" r="40" fill="#335f7b"/><circle cx="578" cy="400" r="40" fill="#ae824f"/><circle cx="858" cy="400" r="40" fill="#657d72"/>
+  <text x="298" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#fff">A</text>
+  <text x="578" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#fff">B</text>
+  <text x="858" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#fff">C</text>
+  <text x="600" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#6d665c">公开演示用收纳分区示意</text>
+</svg>
